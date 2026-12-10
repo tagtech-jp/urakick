@@ -1,6 +1,8 @@
-import fs from "fs";
-import path from "path";
 import matter from "gray-matter";
+// Build-time import of the rules MDX (raw text via raw-loader, see
+// next.config.ts) so /rules is fully static: content is baked in at
+// build time with no runtime filesystem access.
+import rawRules from "@/content/rules/oki-10.mdx";
 
 export type Rule = {
   id: number;
@@ -25,11 +27,8 @@ export type RuleData = {
   body: string;
 };
 
-const RULES_FILE = path.join(process.cwd(), "content", "rules", "oki-10.mdx");
-
 export function getRules(): RuleData {
-  const raw = fs.readFileSync(RULES_FILE, "utf-8");
-  const { data, content } = matter(raw);
+  const { data, content } = matter(rawRules);
   return {
     frontmatter: data as RuleFrontmatter,
     body: content.trim(),

@@ -1,5 +1,8 @@
 import { ImageResponse } from "next/og";
 
+// Static export (output: "export") requires explicit force-static on metadata image routes.
+export const dynamic = "force-static";
+
 export const size = { width: 512, height: 512 };
 export const contentType = "image/png";
 
