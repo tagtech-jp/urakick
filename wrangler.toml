@@ -1,0 +1,7 @@
+# Cloudflare Pages project configuration for urakick.tagtech.jp.
+# Secrets (KICK_CLIENT_ID / KICK_CLIENT_SECRET / YOUTUBE_API_KEY) are
+# registered in the Cloudflare dashboard / via `wrangler pages secret put`.
+# Never write secret values in this file.
+name = "urakick"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "out"

@@ -47,3 +47,9 @@ secrets/
 __pycache__/
 .pytest_cache/
 *.pyc
+
+# Cloudflare
+/.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
