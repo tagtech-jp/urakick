@@ -41,7 +41,7 @@ type StreamingPlatform = "kick" | "youtube" | "twitch" | "fuwacchi" | "niconico"
 
 **環境変数追加（.env.local）**:
 ```
-YOUTUBE_API_KEY=<YouTube Data API v3 キー>
+YOUTUBE_API_KEY=<迺ｰ蠅・､画焚縺ｫ險ｭ螳壹☆繧九ょ､縺ｯ縺薙％縺ｫ譖ｸ縺九↑縺・
 ```
 
 **実装箇所**: `lib/live-status.ts` の `checkPlatform()` に追加
