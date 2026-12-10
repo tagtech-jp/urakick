@@ -5,6 +5,7 @@ export const contentType = "image/png";
 
 // 裏キック団 favicon: angular "K" (Kick) in Kick green on the site's dark background.
 // Drawn with plain divs so it renders identically in next/og (satori) and stays legible at 16px.
+// Replaces the old UKD favicon.ico/icon.png (removed in the same series of commits).
 export default function Icon() {
   return new ImageResponse(
     (
