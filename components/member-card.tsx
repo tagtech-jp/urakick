@@ -41,9 +41,13 @@ function LiveBadge({ status }: { status: LiveStatus }) {
 export function MemberCard({
   member,
   status,
+  bioChunks,
+  openLabel,
 }: {
   member: Member;
   status: LiveStatus;
+  bioChunks: string[];
+  openLabel: React.ReactNode;
 }) {
   const xSocial = member.socials.find((s) => s.platform === "x");
   const kickPlatform = member.streamingPlatforms.find(
@@ -123,7 +127,7 @@ export function MemberCard({
       <div className="flex flex-1 flex-col gap-2 p-4">
         <div className="min-w-0">
           <h3 className="font-display text-3xl leading-tight text-foreground sm:text-4xl">
-            {member.name}
+            <span className="kb">{member.name}</span>
           </h3>
           {member.handle ? (
             <p className="mt-1 truncate font-mono text-xs text-muted-foreground">
@@ -153,7 +157,12 @@ export function MemberCard({
           </div>
         ) : member.bio ? (
           <p className="line-clamp-2 text-sm text-muted-foreground">
-            {member.bio}
+            {bioChunks.map((c, i) => (
+              <span key={i}>
+                {i > 0 ? <wbr /> : null}
+                <span className="kb">{c}</span>
+              </span>
+            ))}
           </p>
         ) : null}
 
@@ -168,7 +177,7 @@ export function MemberCard({
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[var(--accent-pink)] opacity-75" />
               <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-[var(--accent-pink)]" />
             </span>
-            配信ページを開く →
+            {openLabel} →
           </a>
         ) : null}
       </div>

@@ -1,5 +1,6 @@
 import { Hero } from "@/components/hero";
 import { LiveStatusCard } from "@/components/live-status-card";
+import { JpText } from "@/components/jp-text";
 
 const ACTIVITIES = [
   {
@@ -19,7 +20,18 @@ const ACTIVITIES = [
 export default function Home() {
   return (
     <>
-      <Hero />
+      <Hero
+        lead={
+          <>
+            <JpText text="ふわっちを主に活動しているメンバーが、" />
+            <span className="text-kick font-bold">Kick</span>
+            <JpText text="を盛り上げるために" />
+            <br className="hidden sm:inline" />
+            <span className="font-bold"><JpText text="全一団長" /></span>
+            <JpText text="が設立した配信者集団です。" />
+          </>
+        }
+      />
 
       <section className="mx-auto w-full max-w-5xl px-4 py-20 sm:px-6 lg:px-8">
         <div className="mb-12">
@@ -37,9 +49,9 @@ export default function Home() {
               key={item.title}
               className="card-elevated rounded-lg bg-card p-6"
             >
-              <h3 className="text-lg font-bold tracking-tight">{item.title}</h3>
+              <h3 className="text-lg font-bold tracking-tight"><JpText text={item.title} maxLen={10} /></h3>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                {item.body}
+                <JpText text={item.body} />
               </p>
             </article>
           ))}
@@ -47,7 +59,13 @@ export default function Home() {
       </section>
 
       <section className="mx-auto w-full max-w-5xl px-4 pb-20 sm:px-6 lg:px-8">
-        <LiveStatusCard />
+        <LiveStatusCard
+          loadingText={<JpText text="取得中..." />}
+          liveSuffix={<JpText text="が配信中" />}
+          noneText={<JpText text="現在、配信中のメンバーはいません" />}
+          totalText={<JpText text="名 / 1分ごとに自動更新" />}
+          membersLabel={<JpText text="メンバー" />}
+        />
       </section>
     </>
   );

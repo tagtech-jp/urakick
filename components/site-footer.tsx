@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { JpText } from "@/components/jp-text";
 
 export function SiteFooter() {
   return (
@@ -8,32 +9,32 @@ export function SiteFooter() {
           <div>
             <p className="text-base font-bold tracking-wide">
               <span className="text-kick-soft">The Back Kick Gang</span>
-              <span className="ml-2 text-sm text-muted-foreground">裏キック団</span>
+              <span className="ml-2 text-sm text-muted-foreground"><JpText text="裏キック団" /></span>
             </p>
             <p className="mt-1 text-xs text-muted-foreground">
-              ふわっち発・Kickを盛り上げる配信者集団
+              <JpText text="ふわっち発・Kickを盛り上げる配信者集団" />
             </p>
           </div>
           <nav className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground">
             <Link href="/" className="hover:text-[var(--accent-kick)]">
-              ホーム
+              <JpText text="ホーム" />
             </Link>
             <Link href="/members" className="hover:text-[var(--accent-kick)]">
-              メンバー
+              <JpText text="メンバー" />
             </Link>
             <Link href="/about" className="hover:text-[var(--accent-kick)]">
-              アバウト
+              <JpText text="アバウト" />
             </Link>
             <Link href="/rules" className="hover:text-[var(--accent-kick)]">
-              ルール
+              <JpText text="ルール" />
             </Link>
             <Link href="/contact" className="hover:text-[var(--accent-kick)]">
-              お問い合わせ
+              <JpText text="お問い合わせ" />
             </Link>
           </nav>
         </div>
         <p className="text-xs text-muted-foreground/70">
-          © {new Date().getFullYear()} The Back Kick Gang / 裏キック団
+          © {new Date().getFullYear()} The Back Kick Gang / <JpText text="裏キック団" />
         </p>
       </div>
     </footer>

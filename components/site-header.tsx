@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { JpText } from "@/components/jp-text";
 
 const NAV_ITEMS = [
   { href: "/", label: "ホーム" },
@@ -24,7 +25,7 @@ export function SiteHeader() {
               href={item.href}
               className="rounded px-1.5 py-1 text-[10px] font-bold text-muted-foreground transition-colors hover:text-[var(--accent-kick)] sm:px-2 sm:text-xs lg:text-sm"
             >
-              {item.label}
+              <JpText text={item.label} maxLen={10} />
             </Link>
           ))}
         </nav>

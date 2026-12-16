@@ -23,8 +23,24 @@ function formatTime(date: Date | null): string {
 
 export function LiveMembersGrid({
   initialStatuses,
+  bioChunks,
+  loadingText,
+  errorText,
+  liveSuffix,
+  noneText,
+  totalText,
+  updatedLabel,
+  openLabel,
 }: {
   initialStatuses?: Record<string, LiveStatus>;
+  bioChunks: Record<string, string[]>;
+  loadingText: React.ReactNode;
+  errorText: React.ReactNode;
+  liveSuffix: React.ReactNode;
+  noneText: React.ReactNode;
+  totalText: React.ReactNode;
+  updatedLabel: React.ReactNode;
+  openLabel: React.ReactNode;
 }) {
   const [statuses, setStatuses] = useState<Record<string, LiveStatus>>(
     initialStatuses ?? {},
@@ -85,22 +101,20 @@ export function LiveMembersGrid({
     <>
       <p className="mt-3 text-xs text-muted-foreground/80">
         {loading ? (
-          <span className="text-foreground/70">取得中...</span>
+          <span className="text-foreground/70">{loadingText}</span>
         ) : error ? (
-          <span className="text-[var(--accent-pink)]">
-            ● 配信状態の取得に失敗しました
-          </span>
+          <span className="text-[var(--accent-pink)]">{errorText}</span>
         ) : liveCount > 0 ? (
           <span className="font-bold text-[var(--accent-pink)]">
-            ● {liveCount}名 配信中
+            ● {liveCount}{liveSuffix}
           </span>
         ) : (
-          <span>○ 現在配信中のメンバーはいません</span>
+          <span>{noneText}</span>
         )}
         <span className="mx-2 text-border">/</span>
-        <span>全 {members.length} 名</span>
+        <span><span className="kb">全 {members.length} </span>{totalText}</span>
         <span className="mx-2 text-border">/</span>
-        <span>最終更新 {formatTime(lastUpdated)}</span>
+        <span>{updatedLabel} {formatTime(lastUpdated)}</span>
       </p>
 
       <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
@@ -109,6 +123,8 @@ export function LiveMembersGrid({
             key={member.slug}
             member={member}
             status={statuses[member.slug] ?? { isLive: false }}
+            bioChunks={bioChunks[member.slug] ?? []}
+            openLabel={openLabel}
           />
         ))}
       </div>

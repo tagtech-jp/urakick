@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { XIcon } from "@/components/x-icon";
+import { JpText } from "@/components/jp-text";
 
 export const metadata: Metadata = {
   title: "CONTACT / 裏キック団",
@@ -19,7 +20,7 @@ export default function ContactPage() {
           CONTACT
         </p>
         <h1 className="mt-2 text-4xl font-black tracking-tight sm:text-5xl">
-          お問い合わせ
+          <JpText text="お問い合わせ" maxLen={10} />
         </h1>
       </header>
 
@@ -30,22 +31,22 @@ export default function ContactPage() {
               FOR FANS
             </p>
             <h2 className="mt-2 text-2xl font-black tracking-tight">
-              メンバーへの連絡
+              <JpText text="メンバーへの連絡" maxLen={10} />
             </h2>
           </header>
           <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">
-            メンバー個人への応援メッセージ、ファンレター、
+            <JpText text="メンバー個人への応援メッセージ、ファンレター、" />
             <br />
-            その他個別のご連絡は
+            <JpText text="その他個別のご連絡は" />
             <span className="mx-1 font-bold text-foreground">X の DM</span>
-            よりお願いします。
+            <JpText text="よりお願いします。" />
           </p>
           <div className="mt-auto">
             <Link
               href="/members"
               className="inline-flex items-center gap-2 rounded-md border border-[var(--accent-kick)]/60 bg-[var(--accent-kick)]/15 px-5 py-3 text-sm font-bold tracking-wider text-[var(--accent-kick)] transition-all hover:bg-[var(--accent-kick)]/25"
             >
-              メンバーから探す →
+              <JpText text="メンバーから探す" /> →
             </Link>
           </div>
         </article>
@@ -56,13 +57,13 @@ export default function ContactPage() {
               FOR BUSINESS
             </p>
             <h2 className="mt-2 text-2xl font-black tracking-tight">
-              裏キック団について
+              <JpText text="裏キック団について" maxLen={10} />
             </h2>
           </header>
           <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">
-            裏キック団全体に関するお問い合わせ、
+            <JpText text="裏キック団全体に関するお問い合わせ、" />
             <br />
-            案件のご相談、コラボレーションについてはこちら。
+            <JpText text="案件のご相談、コラボレーションについてはこちら。" />
           </p>
           <div className="mt-auto">
             <a
@@ -74,7 +75,7 @@ export default function ContactPage() {
               <XIcon size={18} />
               <span>{CHAIRMAN_X_HANDLE}</span>
               <span className="whitespace-nowrap text-xs font-normal text-muted-foreground">
-                （全一 / ぜんいつ）
+                <JpText text="（全一 / ぜんいつ）" />
               </span>
             </a>
           </div>
@@ -82,7 +83,7 @@ export default function ContactPage() {
       </div>
 
       <div className="mt-12 border-t border-border/60 pt-6 text-xs tracking-widest text-muted-foreground/70">
-        ※ 内容を確認後、順次ご返信いたします
+        <JpText text="※ 内容を確認後、順次ご返信いたします" />
       </div>
     </section>
   );

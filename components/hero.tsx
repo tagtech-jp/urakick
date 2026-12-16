@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import Link from "next/link";
 
-export function Hero() {
+export function Hero({ lead }: { lead: React.ReactNode }) {
   return (
     <section className="relative min-h-svh w-full overflow-hidden border-b border-border/60">
       <video
@@ -47,7 +47,7 @@ export function Hero() {
             The Back Kick Gang
           </span>
           <span className="mt-2 block text-base font-bold tracking-tight text-foreground/85 sm:text-xl lg:text-2xl">
-            裏キック団
+            <span className="kb">裏キック団</span>
           </span>
         </motion.h1>
 
@@ -57,12 +57,7 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.25 }}
           className="max-w-2xl text-sm leading-relaxed text-foreground/95 drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)] sm:text-base lg:text-lg"
         >
-          ふわっちを主に活動しているメンバーが、
-          <span className="text-kick font-bold">Kick</span>
-          を盛り上げるために
-          <br className="hidden sm:inline" />
-          <span className="font-bold">全一団長</span>
-          が設立した配信者集団です。
+          {lead}
         </motion.p>
 
         <motion.div
@@ -75,13 +70,13 @@ export function Hero() {
             href="/members"
             className="rounded-md border border-[var(--accent-kick)]/70 bg-[var(--accent-kick)]/15 px-5 py-2.5 text-sm font-bold tracking-wider text-[var(--accent-kick)] transition-all hover:bg-[var(--accent-kick)]/25 sm:px-6 sm:py-3 sm:text-base"
           >
-            メンバー →
+            <span className="kb">メンバー</span> →
           </Link>
           <Link
             href="/rules"
             className="rounded-md border border-border bg-card/80 px-5 py-2.5 text-sm font-bold tracking-wider text-foreground/90 backdrop-blur transition-all hover:border-foreground hover:text-foreground sm:px-6 sm:py-3 sm:text-base"
           >
-            ルール
+            <span className="kb">ルール</span>
           </Link>
         </motion.div>
       </div>

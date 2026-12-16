@@ -10,6 +10,7 @@
     "pages:dev": "wrangler pages dev out"
   },
   "dependencies": {
+    "budoux": "^0.10.5",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "framer-motion": "^12.38.0",

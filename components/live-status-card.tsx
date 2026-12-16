@@ -10,7 +10,19 @@ type ApiResponse = {
   fetchedAt: number;
 };
 
-export function LiveStatusCard() {
+export function LiveStatusCard({
+  loadingText,
+  liveSuffix,
+  noneText,
+  totalText,
+  membersLabel,
+}: {
+  loadingText: React.ReactNode;
+  liveSuffix: React.ReactNode;
+  noneText: React.ReactNode;
+  totalText: React.ReactNode;
+  membersLabel: React.ReactNode;
+}) {
   const [liveCount, setLiveCount] = useState<number | null>(null);
 
   useEffect(() => {
@@ -51,27 +63,25 @@ export function LiveStatusCard() {
         </p>
         <p className="mt-2 text-2xl font-black tracking-tight sm:text-3xl">
           {liveCount === null ? (
-            <span className="text-foreground/60">取得中...</span>
+            <span className="text-foreground/60">{loadingText}</span>
           ) : liveCount > 0 ? (
             <span>
-              <span className="text-[var(--accent-pink)]">{liveCount}名</span>
-              が配信中
+              <span className="kb text-[var(--accent-pink)]">{liveCount}名</span>
+              {liveSuffix}
             </span>
           ) : (
-            <span className="text-foreground/85">
-              現在、配信中のメンバーはいません
-            </span>
+            <span className="text-foreground/85">{noneText}</span>
           )}
         </p>
         <p className="mt-1 text-sm text-muted-foreground">
-          全 {members.length} 名 / 1分ごとに自動更新
+          <span className="kb">全 {members.length} </span>{totalText}
         </p>
       </div>
       <Link
         href="/members"
         className="rounded-md border border-[var(--accent-kick)]/60 bg-[var(--accent-kick)]/10 px-5 py-2.5 text-sm font-bold tracking-wider text-[var(--accent-kick)] transition-all hover:bg-[var(--accent-kick)]/20"
       >
-        メンバー →
+        {membersLabel} →
       </Link>
     </div>
   );
