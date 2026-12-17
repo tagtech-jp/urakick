@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Noto_Sans_JP, JetBrains_Mono, RocknRoll_One } from "next/font/google";
 import "./globals.css";
+import { pageSocialMetadata } from "@/lib/site-metadata";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 
@@ -30,13 +31,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://urakick.tagtech.jp"),
   // Self-canonical per route, resolved against metadataBase (urakick.tagtech.jp).
   alternates: { canonical: "./" },
-  openGraph: {
-    title: "The Back Kick Gang / 裏キック団",
-    description:
-      "ふわっちを主に活動しているメンバーが Kick を盛り上げるために、全一団長が設立した配信者集団。",
-    type: "website",
-    url: "./",
-  },
+  ...pageSocialMetadata(
+    "The Back Kick Gang / 裏キック団",
+    "ふわっちを主に活動しているメンバーが Kick を盛り上げるために、全一団長が設立した配信者集団。",
+    "./",
+  ),
 };
 
 export default function RootLayout({
