@@ -5,7 +5,7 @@
       "slug": "zenitu_desu",
       "name": "全一",
       "role": "裏キック団 / 団長",
-      "avatar": "/avatars/zenitu_desu.png",
+      "avatar": "/avatars/zenitu_desu.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
@@ -21,7 +21,7 @@
       "slug": "eseaka-nyan",
       "name": "エセアカにゃん",
       "role": "裏キック団 / メンバー",
-      "avatar": "/avatars/eseakanyan0928.png",
+      "avatar": "/avatars/eseakanyan0928.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
@@ -37,7 +37,7 @@
       "slug": "occhichi-hime",
       "name": "おっちち姫",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/akirametai_hime",
+      "avatar": "/avatars/akirametai_hime.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
@@ -53,7 +53,7 @@
       "slug": "erupi",
       "name": "えるぴ",
       "role": "裏キック団 / メンバー",
-      "avatar": "/avatars/erupi1022.png",
+      "avatar": "/avatars/erupi1022.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
@@ -69,7 +69,7 @@
       "slug": "aizawa-koki",
       "name": "相沢香輝",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/Kana_A369",
+      "avatar": "/avatars/kokiaizawa.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
@@ -85,7 +85,7 @@
       "slug": "murohi",
       "name": "奇天烈むろひ",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/kiteretsumurohi",
+      "avatar": "/avatars/kiteretsu661.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
@@ -101,7 +101,7 @@
       "slug": "endy",
       "name": "エンディー",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/endy_yokosuka",
+      "avatar": "/avatars/endynomikamado.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
@@ -117,7 +117,7 @@
       "slug": "maruco",
       "name": "まるこ",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/xjapanlastgig",
+      "avatar": "/avatars/maruco10.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
@@ -133,7 +133,7 @@
       "slug": "naka-chan",
       "name": "なかちゃん",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/7980ken",
+      "avatar": "/avatars/naka7980naka.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
@@ -149,7 +149,7 @@
       "slug": "migi-chichi",
       "name": "右乳",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/migi_fuwa",
+      "avatar": "/avatars/migichichi.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
@@ -165,7 +165,7 @@
       "slug": "pompika-satoshi",
       "name": "ぽんぴかさとし",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/PompikaSatoshi",
+      "avatar": "/avatars/pompikasatoshi.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",

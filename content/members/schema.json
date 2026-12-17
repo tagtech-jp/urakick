@@ -41,7 +41,7 @@
         },
         "avatar": {
           "type": "string",
-          "description": "アバター画像。X（Twitter）アバターを使う場合: https://unavatar.io/x/{x_handle}　独自画像の場合: /avatars/{kick_username}.png"
+          "description": "アバター画像。自サイト保存のWebP: /avatars/{kick_username}.webp（512px以下に縮小）"
         },
         "streamingPlatforms": {
           "type": "array",

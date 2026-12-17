@@ -10,11 +10,6 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "unavatar.io",
-        pathname: "/**",
-      },
-      {
-        protocol: "https",
         hostname: "picsum.photos",
         pathname: "/**",
       },
