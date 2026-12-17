@@ -2,11 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { XIcon } from "@/components/x-icon";
 import { JpText } from "@/components/jp-text";
+import { pageSocialMetadata } from "@/lib/site-metadata";
 
 export const metadata: Metadata = {
   title: "CONTACT / 裏キック団",
   description:
     "裏キック団へのお問い合わせ・コラボ依頼などはこちらから。メンバー個人へのご連絡はXのDMよりお願いします。",
+  ...pageSocialMetadata(
+    "CONTACT / 裏キック団",
+    "裏キック団へのお問い合わせ・コラボ依頼などはこちらから。メンバー個人へのご連絡はXのDMよりお願いします。",
+    "/contact",
+  ),
 };
 
 const CHAIRMAN_X_URL = "https://x.com/zenitu1217";

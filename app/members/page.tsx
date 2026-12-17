@@ -2,11 +2,17 @@ import { LiveMembersGrid } from "@/components/live-members-grid";
 import type { Metadata } from "next";
 import { JpText, jpChunks } from "@/components/jp-text";
 import { members } from "@/content/members";
+import { pageSocialMetadata } from "@/lib/site-metadata";
 
 export const metadata: Metadata = {
   title: "MEMBERS / 裏キック団",
   description:
     "裏キック団 メンバー。配信中のメンバーは LIVE バッジ付きで表示し、クリックでそのまま配信ページへ移動できます。",
+  ...pageSocialMetadata(
+    "MEMBERS / 裏キック団",
+    "裏キック団 メンバー。配信中のメンバーは LIVE バッジ付きで表示し、クリックでそのまま配信ページへ移動できます。",
+    "/members",
+  ),
 };
 
 export default function MembersPage() {

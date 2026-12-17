@@ -60,6 +60,11 @@ type LiveStatus = {
   title?: string;
   viewers?: number;
   thumbnail?: string;
+  // Kick category name (channel.category.name); live only.
+  category?: string;
+  // Stream start time (stream.start_time, ISO 8601); live only.
+  // Clients derive elapsed time from this.
+  startedAt?: string;
 };
 
 interface Env {
@@ -146,9 +151,11 @@ async function getKickAccessToken(env: Env): Promise<string | null> {
 type KickChannel = {
   slug?: string;
   stream_title?: string;
+  category?: { name?: string } | null;
   stream?: {
     is_live?: boolean;
     viewer_count?: number;
+    start_time?: string;
     thumbnail?: string;
     // stream.url / stream.key exist upstream but are deliberately not
     // declared or read here: they must never reach the client.
@@ -212,6 +219,8 @@ async function fetchKickChannels(
             title: channel.stream_title,
             viewers: stream.viewer_count,
             thumbnail: stream.thumbnail ?? undefined,
+            category: channel.category?.name ?? undefined,
+            startedAt: stream.start_time ?? undefined,
           });
         }
         return { kind: "ok", liveByUsername, seenSlugs };

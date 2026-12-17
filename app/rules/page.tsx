@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import { getRules } from "@/lib/rules";
 import { JpText } from "@/components/jp-text";
+import { pageSocialMetadata } from "@/lib/site-metadata";
 
 export function generateMetadata(): Metadata {
   const { frontmatter } = getRules();
   return {
     title: "RULES / 裏キック団ルール",
     description: frontmatter.description,
+    ...pageSocialMetadata(
+      "RULES / 裏キック団ルール",
+      frontmatter.description,
+      "/rules",
+    ),
   };
 }
 

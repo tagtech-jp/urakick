@@ -1,19 +1,20 @@
 # アバター画像管理ガイド
 
 メンバーのアバター画像を管理するディレクトリです。
+全11名分を自サイト保存（外部サービス依存なし）しています。
 
 ---
 
 ## ファイル命名規則
 
 ```
-{プラットフォームユーザー名}.png   ← メイン（必須）
-{プラットフォームユーザー名}.webp  ← WebP版（推奨）
+{kickユーザー名}.webp
 ```
 
-例: `eseakanyan0928.png` / `eseakanyan0928.webp`
+例: `eseakanyan0928.webp`
 
-> **注意**: `members/` ディレクトリの旧ファイルは `.deprecated` 拡張子で保持（削除確認待ち）。新規追加はすべて `avatars/` を使用。
+`content/members/members.json` の `avatar` フィールドは
+`/avatars/{kickユーザー名}.webp` を指します。
 
 ---
 
@@ -21,45 +22,35 @@
 
 | 項目 | 推奨値 |
 |-----|-------|
-| サイズ | 512×512 px（正方形） |
-| 形式 | PNG（メイン）+ WebP（軽量版） |
-| PNGサイズ目安 | 300〜500 KB |
-| WebPサイズ目安 | 30〜80 KB（PNG比 80〜90% 削減） |
+| サイズ | 512×512 px以下（正方形、元画像より拡大しない） |
+| 形式 | WebP（品質82目安） |
 | 縦横比 | 1:1（正方形必須） |
 
 ---
 
 ## 追加・更新手順
 
-### 新規追加
-
-1. 512×512 の PNG 画像を用意
-2. ファイル名を `{ユーザー名}.png` で保存
-3. WebP も生成（ffmpeg で変換）:
-   ```
-   ffmpeg -i {ユーザー名}.png -vf "scale=512:512:flags=lanczos" -quality 85 {ユーザー名}.webp
-   ```
-4. `content/members/members.json` の `avatar` フィールドを `/avatars/{ユーザー名}.png` に設定
-5. GitHub にプッシュ → Vercel に自動デプロイ
-
-### 画像差し替え
-
-1. 同じファイル名で上書き（`.png` / `.webp` 両方）
-2. プッシュするだけで自動反映
+1. 公開プロフィール画像（Kick / X）を用意する
+2. 正方形に切り出し、512px以下へ縮小してWebP化する
+3. `{kickユーザー名}.webp` としてこのディレクトリに保存する
+4. `content/members/members.json` の `avatar` を `/avatars/{kickユーザー名}.webp` に設定する
 
 ---
 
-## 現在の登録ファイル
+## 現在の登録ファイルと出典（2026-12-17取得）
 
-| ファイル | メンバー名 | サイズ |
-|--------|----------|-------|
-| zenitu_desu.png | 全一（団長） | 約90 KB |
-| zenitu_desu.webp | 全一（団長） | — |
-| erupi1022.png | えるぴ | 約400 KB |
-| erupi1022.webp | えるぴ | — |
-| eseakanyan0928.png | エセアカにゃん | 410 KB |
-| eseakanyan0928.webp | エセアカにゃん | 37.5 KB |
+| ファイル | メンバー | 出典 |
+|--------|----------|------|
+| zenitu_desu.webp | 全一（団長） | 既存ローカルPNG（512×512）からWebP化 |
+| eseakanyan0928.webp | エセアカにゃん | 既存ローカルPNG（512×512）からWebP化 |
+| erupi1022.webp | えるぴ | 既存ローカルPNG（512×512）からWebP化 |
+| akirametai_hime.webp | おっちち姫 | X公開プロフィール画像（https://unavatar.io/x/akirametai_hime 経由で取得） |
+| kokiaizawa.webp | 相沢香輝 | X公開プロフィール画像（https://unavatar.io/x/Kana_A369 経由で取得） |
+| kiteretsu661.webp | 奇天烈むろひ | X公開プロフィール画像（https://unavatar.io/x/kiteretsumurohi 経由で取得） |
+| endynomikamado.webp | エンディー | X公開プロフィール画像（https://unavatar.io/x/endy_yokosuka 経由で取得） |
+| maruco10.webp | まるこ | X公開プロフィール画像（https://unavatar.io/x/xjapanlastgig 経由で取得） |
+| naka7980naka.webp | なかちゃん | X公開プロフィール画像（https://unavatar.io/x/7980ken 経由で取得） |
+| migichichi.webp | 右乳 | X公開プロフィール画像（https://unavatar.io/x/migi_fuwa 経由で取得） |
+| pompikasatoshi.webp | ぽんぴかさとし | X公開プロフィール画像（https://unavatar.io/x/PompikaSatoshi 経由で取得） |
 
----
-
-*管理: えるぴ（GitHub: nikkun22）*
+Xのアイコンが変わった場合は再取得して差し替えてください。

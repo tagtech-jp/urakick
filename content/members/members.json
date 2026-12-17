@@ -5,23 +5,33 @@
       "slug": "zenitu_desu",
       "name": "全一",
       "role": "裏キック団 / 団長",
-      "avatar": "/avatars/zenitu_desu.png",
+      "bio": "裏キック団団長。「LIFE is LIVESTREAM！人生こそ放送！」18歳でPeerCastデビュー、ニコ生を経て放送歴19年。FXやゲームを色々やっていく。",
+      "avatar": "/avatars/zenitu_desu.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
           "username": "zenitu_desu",
           "url": "https://kick.com/zenitu_desu"
+        },
+        {
+          "platform": "fuwacchi",
+          "username": "t:zenitu1217",
+          "url": "https://whowatch.tv/profile/t:zenitu1217"
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/zenitu1217" }
+        {
+          "platform": "x",
+          "url": "https://x.com/zenitu1217"
+        }
       ]
     },
     {
       "slug": "eseaka-nyan",
       "name": "エセアカにゃん",
       "role": "裏キック団 / メンバー",
-      "avatar": "/avatars/eseakanyan0928.png",
+      "bio": "メインはふわっち、配信歴15年。「コミュ症です、よろしくお願いします」と本人談。",
+      "avatar": "/avatars/eseakanyan0928.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
@@ -30,14 +40,18 @@
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/eseakanyan2525" }
+        {
+          "platform": "x",
+          "url": "https://x.com/eseakanyan2525"
+        }
       ]
     },
     {
       "slug": "occhichi-hime",
       "name": "おっちち姫",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/akirametai_hime",
+      "bio": "気楽にやります。",
+      "avatar": "/avatars/akirametai_hime.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
@@ -46,30 +60,43 @@
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/akirametai_hime" }
+        {
+          "platform": "x",
+          "url": "https://x.com/akirametai_hime"
+        }
       ]
     },
     {
       "slug": "erupi",
       "name": "えるぴ",
       "role": "裏キック団 / メンバー",
-      "avatar": "/avatars/erupi1022.png",
+      "bio": "ニートがAIで事業をする配信。全員AI・予算0円で稼げるのか検証中。サブで相場歴19年の株/FXライブ解説も。",
+      "avatar": "/avatars/erupi1022.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
           "username": "erupi1022",
           "url": "https://kick.com/erupi1022"
+        },
+        {
+          "platform": "fuwacchi",
+          "username": "t:kuroppi1022",
+          "url": "https://whowatch.tv/profile/t:kuroppi1022"
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/erupi1022" }
+        {
+          "platform": "x",
+          "url": "https://x.com/erupi22"
+        }
       ]
     },
     {
       "slug": "aizawa-koki",
       "name": "相沢香輝",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/Kana_A369",
+      "bio": "2023年7月からふわっち配信者、元パーソナルトレーナー。「アイ・ザ・ワールドへようこそ」。",
+      "avatar": "/avatars/kokiaizawa.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
@@ -78,46 +105,67 @@
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/Kana_A369" }
+        {
+          "platform": "x",
+          "url": "https://x.com/Kana_A369"
+        }
       ]
     },
     {
       "slug": "murohi",
       "name": "奇天烈むろひ",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/kiteretsumurohi",
+      "bio": "ゆるくてサイバーな配信をする配信者／イラストレーター。雑談・散歩・外食・ひとり旅・お絵描き・ゲームなど、平日朝9時「奇天烈モーニング」。",
+      "avatar": "/avatars/kiteretsu661.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
           "username": "kiteretsu661",
           "url": "https://kick.com/kiteretsu661"
+        },
+        {
+          "platform": "fuwacchi",
+          "username": "w:04200798",
+          "url": "https://whowatch.tv/profile/w:04200798"
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/kiteretsumurohi" }
+        {
+          "platform": "x",
+          "url": "https://x.com/kiteretsumurohi"
+        }
       ]
     },
     {
       "slug": "endy",
       "name": "エンディー",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/endy_yokosuka",
+      "bio": "横須賀在住、定時配信は5時から8時間。母がイギリス人でTOEIC935、英語が話せる。元ホストを経てふわっち専業、ディズニーとマーベルが大好き。",
+      "avatar": "/avatars/endynomikamado.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
           "username": "endynomikamado",
           "url": "https://kick.com/endynomikamado"
+        },
+        {
+          "platform": "fuwacchi",
+          "username": "w:endy_nomikamado",
+          "url": "https://whowatch.tv/profile/w:endy_nomikamado"
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/endy_yokosuka" }
+        {
+          "platform": "x",
+          "url": "https://x.com/endy_yokosuka"
+        }
       ]
     },
     {
       "slug": "maruco",
       "name": "まるこ",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/xjapanlastgig",
+      "avatar": "/avatars/maruco10.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
@@ -126,46 +174,68 @@
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/xjapanlastgig" }
+        {
+          "platform": "x",
+          "url": "https://x.com/xjapanlastgig"
+        }
       ]
     },
     {
       "slug": "naka-chan",
       "name": "なかちゃん",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/7980ken",
+      "bio": "よっさんファミリー1番弟子。「一期一会大切に、無言フォロー大歓迎！」",
+      "avatar": "/avatars/naka7980naka.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
           "username": "naka7980naka",
           "url": "https://kick.com/naka7980naka"
+        },
+        {
+          "platform": "fuwacchi",
+          "username": "w:global7980",
+          "url": "https://whowatch.tv/profile/w:global7980"
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/7980ken" }
+        {
+          "platform": "x",
+          "url": "https://x.com/7980ken"
+        }
       ]
     },
     {
       "slug": "migi-chichi",
       "name": "右乳",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/migi_fuwa",
+      "bio": "YouTube「夜の美女にインタビュー」と「ジャーナリスト右乳」を手がける配信者。",
+      "avatar": "/avatars/migichichi.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
           "username": "migichichi",
           "url": "https://kick.com/migichichi"
+        },
+        {
+          "platform": "fuwacchi",
+          "username": "w:migi_ch",
+          "url": "https://whowatch.tv/profile/w:migi_ch"
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/migi_fuwa" }
+        {
+          "platform": "x",
+          "url": "https://x.com/migi_fuwa"
+        }
       ]
     },
     {
       "slug": "pompika-satoshi",
       "name": "ぽんぴかさとし",
       "role": "裏キック団 / メンバー",
-      "avatar": "https://unavatar.io/x/PompikaSatoshi",
+      "bio": "配信でオリパに復讐を誓う男。ほぼ毎日22時から配信開始。",
+      "avatar": "/avatars/pompikasatoshi.webp",
       "streamingPlatforms": [
         {
           "platform": "kick",
@@ -174,7 +244,10 @@
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/PompikaSatoshi" }
+        {
+          "platform": "x",
+          "url": "https://x.com/PompikaSatoshi"
+        }
       ]
     }
   ]
