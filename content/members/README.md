@@ -17,7 +17,7 @@
   "slug": "member-slug",
   "name": "表示名",
   "role": "裏キック団 / メンバー",
-  "avatar": "https://unavatar.io/x/x_handle_name",
+  "avatar": "/avatars/kick_channel_id.webp",
   "streamingPlatforms": [
     {
       "platform": "kick",
@@ -43,7 +43,7 @@
 | `slug` | ✅ | 英小文字・数字・ハイフンのみ。URLに使用。**一度決めたら変更不可** |
 | `name` | ✅ | サイトに表示する名前 |
 | `role` | ✅ | 団長: `"裏キック団 / 団長"` / 一般: `"裏キック団 / メンバー"` |
-| `avatar` | ✅ | X アバター自動取得か、独自画像パスを指定（下記参照） |
+| `avatar` | ✅ | 自サイト保存の WebP パスを指定（下記参照） |
 | `streamingPlatforms` | ✅ | 配信プラットフォームの配列（Kickは必須） |
 | `socials` | ✅ | SNSアカウントの配列（空配列 `[]` も可） |
 | `handle` | 任意 | ハンドルネーム |
@@ -53,24 +53,20 @@
 
 ## アバター画像の設定方法
 
-### 方法1: Xアカウントのアバターを自動取得（簡単・推奨）
+アバターは全員分を自サイト保存（WebP）しています。外部サービス
+（unavatar.io 等）への依存は持たない方針です。
+
+1. 公開プロフィール画像（Kick / X）を用意する
+2. 正方形に切り出し、512px以下へ縮小して WebP 化する
+3. 画像ファイルを `public/avatars/` に配置
+   - ファイル名: `{kick_username}.webp`
+4. JSONに設定:
 
 ```json
-"avatar": "https://unavatar.io/x/x_handle_name"
+"avatar": "/avatars/zenitu_desu.webp"
 ```
 
-`x_handle_name` の部分を X の ID（@なし）に変更するだけ。
-
-### 方法2: 独自画像を使う（画質を細かく制御したい場合）
-
-1. 画像ファイルを `public/avatars/` に配置
-   - ファイル名: `{kick_username}.png`
-   - 推奨サイズ: 512×512px 正方形
-2. JSONに設定:
-
-```json
-"avatar": "/avatars/zenitu_desu.png"
-```
+詳しくは `public/avatars/README.md`（出典一覧つき）を参照。
 
 ---
 
@@ -93,11 +89,15 @@
 ]
 ```
 
+ふわっちのプロフィールURLは `socials` に
+`{ "platform": "fuwacchi", "url": "https://whowatch.tv/profile/t:xxxx" }`
+の形で追加してもカードにリンク表示されます（`streamingPlatforms` 側が優先）。
+
 **使える `platform` の値**:
 - `"kick"` — Kick（ライブ状態の自動取得に対応）
 - `"youtube"` — YouTube Live（ライブ状態の自動取得に対応）
 - `"twitch"` — Twitch（【要実装】）
-- `"fuwacchi"` — ふわっち（【要実装】）
+- `"fuwacchi"` — ふわっち（カードにリンク表示。ライブ状態の自動取得は未対応）
 - `"niconico"` — ニコニコ生放送（【要実装】）
 - `"twitcasting"` — ツイキャス（【要実装】）
 
