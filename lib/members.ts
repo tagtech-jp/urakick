@@ -8,7 +8,12 @@ export type StreamingPlatform =
   | "niconico"
   | "twitcasting";
 
-export type SocialPlatform = "x" | "instagram" | "tiktok" | "discord";
+export type SocialPlatform =
+  | "x"
+  | "instagram"
+  | "tiktok"
+  | "discord"
+  | "fuwacchi";
 
 export type StreamingHandle = {
   platform: StreamingPlatform;

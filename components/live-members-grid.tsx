@@ -50,6 +50,7 @@ export function LiveMembersGrid({
     initialStatuses ? new Date() : null,
   );
   const [error, setError] = useState(false);
+  const [nowMs, setNowMs] = useState(() => Date.now());
 
   useEffect(() => {
     let cancelled = false;
@@ -79,10 +80,13 @@ export function LiveMembersGrid({
 
     fetchStatuses();
     const interval = setInterval(fetchStatuses, POLL_INTERVAL_MS);
+    // Keep elapsed-time labels fresh between polls.
+    const tick = setInterval(() => setNowMs(Date.now()), 30_000);
 
     return () => {
       cancelled = true;
       clearInterval(interval);
+      clearInterval(tick);
     };
   }, []);
 
@@ -125,6 +129,7 @@ export function LiveMembersGrid({
             status={statuses[member.slug] ?? { isLive: false }}
             bioChunks={bioChunks[member.slug] ?? []}
             openLabel={openLabel}
+            nowMs={nowMs}
           />
         ))}
       </div>
