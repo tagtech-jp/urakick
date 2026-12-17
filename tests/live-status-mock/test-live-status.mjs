@@ -32,6 +32,9 @@ if (phase === "happy") {
   check("happy erupi title", erupi?.title === "モック配信タイトル", erupi?.title);
   check("happy erupi viewers", erupi?.viewers === 123, String(erupi?.viewers));
   check("happy erupi liveUrl", erupi?.liveUrl === "https://kick.com/erupi1022", erupi?.liveUrl);
+  check("happy erupi category", erupi?.category === "Just Chatting", erupi?.category);
+  check("happy erupi startedAt", erupi?.startedAt === "2026-12-10T17:00:00Z", erupi?.startedAt);
+  check("happy erupi thumbnail", erupi?.thumbnail === "https://example.invalid/thumb.jpg", erupi?.thumbnail);
   check("happy missing slug offline", a.json.statuses["pompika-satoshi"]?.isLive === false);
   check("happy no stream key leak", !a.text.includes("MOCK_STREAM_KEY_DO_NOT_LEAK"));
   check("happy no rtmps leak", !a.text.includes("rtmps://"));
