@@ -1,0 +1,59 @@
+name: Build Pages artifact
+
+# Manual build for Pages Direct Upload deploys (urakick.tagtech.jp).
+# Produces the same deploy bundle as the PC build: static export in out/
+# plus _worker.js (live-status API) and _routes.json.
+# Deploy itself stays manual via cf.py pages-deploy --project urakick.
+on:
+  workflow_dispatch: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Build static export
+        run: npm run build
+
+      - name: Assemble Pages deploy bundle
+        run: |
+          set -euo pipefail
+          test -f out/sitemap.xml
+          test -f out/robots.txt
+          mkdir -p deploy-bundle
+          cat > /tmp/worker-entry.ts <<'EOF'
+          import { onRequestGet } from "./functions/api/live-status";
+          export default {
+            async fetch(request: Request, env: any, ctx: any) {
+              const url = new URL(request.url);
+              if (url.pathname === "/api/live-status") {
+                if (request.method !== "GET") return new Response("Method Not Allowed", { status: 405 });
+                return onRequestGet({ request, env, params: {}, waitUntil: ctx.waitUntil.bind(ctx), next: async () => env.ASSETS.fetch(request), data: {} } as any);
+              }
+              return env.ASSETS.fetch(request);
+            },
+          };
+          EOF
+          cp /tmp/worker-entry.ts ./worker-entry.ts
+          ./node_modules/.bin/esbuild worker-entry.ts --bundle --format=esm --platform=neutral --target=es2022 --outfile=deploy-bundle/_worker.js
+          rm worker-entry.ts
+          cp -r out/. deploy-bundle/
+          printf '%s' '{"version":1,"include":["/api/*"],"exclude":[]}' > deploy-bundle/_routes.json
+          echo "files: $(find deploy-bundle -type f | wc -l)"
+          ls -la deploy-bundle/sitemap.xml deploy-bundle/robots.txt deploy-bundle/_worker.js
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: urakick-pages-deploy
+          path: deploy-bundle
+          retention-days: 7
