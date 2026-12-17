@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   ...pageSocialMetadata(
     "MEMBERS / 裏キック団",
     "裏キック団 メンバー。配信中のメンバーは LIVE バッジ付きで表示し、クリックでそのまま配信ページへ移動できます。",
+    "/members",
   ),
 };
 

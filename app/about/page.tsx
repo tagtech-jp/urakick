@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   ...pageSocialMetadata(
     "ABOUT / 裏キック団",
     "裏キック団（The Back Kick Gang）について。ふわっちを主に活動しているメンバーが Kick を盛り上げるために、全一団長が設立した配信者集団です。",
+    "/about",
   ),
 };
 

@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   ...pageSocialMetadata(
     "CONTACT / 裏キック団",
     "裏キック団へのお問い合わせ・コラボ依頼などはこちらから。メンバー個人へのご連絡はXのDMよりお願いします。",
+    "/contact",
   ),
 };
 

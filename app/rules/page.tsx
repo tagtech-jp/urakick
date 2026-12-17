@@ -11,6 +11,7 @@ export function generateMetadata(): Metadata {
     ...pageSocialMetadata(
       "RULES / 裏キック団ルール",
       frontmatter.description,
+      "/rules",
     ),
   };
 }
