@@ -5,6 +5,7 @@
       "slug": "zenitu_desu",
       "name": "全一",
       "role": "裏キック団 / 団長",
+      "bio": "裏キック団団長。「LIFE is LIVESTREAM！人生こそ放送！」18歳でPeerCastデビュー、ニコ生を経て放送歴19年。FXやゲームを色々やっていく。",
       "avatar": "/avatars/zenitu_desu.webp",
       "streamingPlatforms": [
         {
@@ -29,6 +30,7 @@
       "slug": "eseaka-nyan",
       "name": "エセアカにゃん",
       "role": "裏キック団 / メンバー",
+      "bio": "メインはふわっち、配信歴15年。「コミュ症です、よろしくお願いします」と本人談。",
       "avatar": "/avatars/eseakanyan0928.webp",
       "streamingPlatforms": [
         {
@@ -48,6 +50,7 @@
       "slug": "occhichi-hime",
       "name": "おっちち姫",
       "role": "裏キック団 / メンバー",
+      "bio": "気楽にやります。",
       "avatar": "/avatars/akirametai_hime.webp",
       "streamingPlatforms": [
         {
@@ -67,6 +70,7 @@
       "slug": "erupi",
       "name": "えるぴ",
       "role": "裏キック団 / メンバー",
+      "bio": "ニートがAIで事業をする配信。全員AI・予算0円で稼げるのか検証中。サブで相場歴19年の株/FXライブ解説も。",
       "avatar": "/avatars/erupi1022.webp",
       "streamingPlatforms": [
         {
@@ -91,6 +95,7 @@
       "slug": "aizawa-koki",
       "name": "相沢香輝",
       "role": "裏キック団 / メンバー",
+      "bio": "2023年7月からふわっち配信者、元パーソナルトレーナー。「アイ・ザ・ワールドへようこそ」。",
       "avatar": "/avatars/kokiaizawa.webp",
       "streamingPlatforms": [
         {
@@ -110,6 +115,7 @@
       "slug": "murohi",
       "name": "奇天烈むろひ",
       "role": "裏キック団 / メンバー",
+      "bio": "ゆるくてサイバーな配信をする配信者／イラストレーター。雑談・散歩・外食・ひとり旅・お絵描き・ゲームなど、平日朝9時「奇天烈モーニング」。",
       "avatar": "/avatars/kiteretsu661.webp",
       "streamingPlatforms": [
         {
@@ -134,6 +140,7 @@
       "slug": "endy",
       "name": "エンディー",
       "role": "裏キック団 / メンバー",
+      "bio": "横須賀在住、定時配信は5時から8時間。母がイギリス人でTOEIC935、英語が話せる。元ホストを経てふわっち専業、ディズニーとマーベルが大好き。",
       "avatar": "/avatars/endynomikamado.webp",
       "streamingPlatforms": [
         {
@@ -177,6 +184,7 @@
       "slug": "naka-chan",
       "name": "なかちゃん",
       "role": "裏キック団 / メンバー",
+      "bio": "よっさんファミリー1番弟子。「一期一会大切に、無言フォロー大歓迎！」",
       "avatar": "/avatars/naka7980naka.webp",
       "streamingPlatforms": [
         {
@@ -201,6 +209,7 @@
       "slug": "migi-chichi",
       "name": "右乳",
       "role": "裏キック団 / メンバー",
+      "bio": "YouTube「夜の美女にインタビュー」と「ジャーナリスト右乳」を手がける配信者。",
       "avatar": "/avatars/migichichi.webp",
       "streamingPlatforms": [
         {
@@ -225,6 +234,7 @@
       "slug": "pompika-satoshi",
       "name": "ぽんぴかさとし",
       "role": "裏キック団 / メンバー",
+      "bio": "配信でオリパに復讐を誓う男。ほぼ毎日22時から配信開始。",
       "avatar": "/avatars/pompikasatoshi.webp",
       "streamingPlatforms": [
         {
