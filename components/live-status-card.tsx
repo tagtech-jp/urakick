@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import Link from "next/link";
 import {
   formatElapsed,
+  jpKeepChunks,
   visibleViewers,
   type LiveStatus,
 } from "@/lib/live-status";
@@ -143,7 +144,12 @@ export function LiveStatusCard({
                   </p>
                   {status.title ? (
                     <p className="mt-1 line-clamp-2 text-sm text-foreground/90 [overflow-wrap:anywhere] [text-wrap:balance]">
-                      {status.title}
+                      {jpKeepChunks(status.title).map((chunk, i) => (
+                        <Fragment key={i}>
+                          {i > 0 ? <wbr /> : null}
+                          <span className="kb">{chunk}</span>
+                        </Fragment>
+                      ))}
                     </p>
                   ) : null}
                   <p className="mt-2 flex flex-wrap items-center gap-1.5 text-[11px] font-bold tracking-wider text-muted-foreground">
