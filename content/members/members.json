@@ -11,10 +11,18 @@
           "platform": "kick",
           "username": "zenitu_desu",
           "url": "https://kick.com/zenitu_desu"
+        },
+        {
+          "platform": "fuwacchi",
+          "username": "t:zenitu1217",
+          "url": "https://whowatch.tv/profile/t:zenitu1217"
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/zenitu1217" }
+        {
+          "platform": "x",
+          "url": "https://x.com/zenitu1217"
+        }
       ]
     },
     {
@@ -30,7 +38,10 @@
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/eseakanyan2525" }
+        {
+          "platform": "x",
+          "url": "https://x.com/eseakanyan2525"
+        }
       ]
     },
     {
@@ -46,7 +57,10 @@
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/akirametai_hime" }
+        {
+          "platform": "x",
+          "url": "https://x.com/akirametai_hime"
+        }
       ]
     },
     {
@@ -59,10 +73,18 @@
           "platform": "kick",
           "username": "erupi1022",
           "url": "https://kick.com/erupi1022"
+        },
+        {
+          "platform": "fuwacchi",
+          "username": "t:kuroppi1022",
+          "url": "https://whowatch.tv/profile/t:kuroppi1022"
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/erupi1022" }
+        {
+          "platform": "x",
+          "url": "https://x.com/erupi22"
+        }
       ]
     },
     {
@@ -78,7 +100,10 @@
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/Kana_A369" }
+        {
+          "platform": "x",
+          "url": "https://x.com/Kana_A369"
+        }
       ]
     },
     {
@@ -91,10 +116,18 @@
           "platform": "kick",
           "username": "kiteretsu661",
           "url": "https://kick.com/kiteretsu661"
+        },
+        {
+          "platform": "fuwacchi",
+          "username": "w:04200798",
+          "url": "https://whowatch.tv/profile/w:04200798"
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/kiteretsumurohi" }
+        {
+          "platform": "x",
+          "url": "https://x.com/kiteretsumurohi"
+        }
       ]
     },
     {
@@ -107,10 +140,18 @@
           "platform": "kick",
           "username": "endynomikamado",
           "url": "https://kick.com/endynomikamado"
+        },
+        {
+          "platform": "fuwacchi",
+          "username": "w:endy_nomikamado",
+          "url": "https://whowatch.tv/profile/w:endy_nomikamado"
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/endy_yokosuka" }
+        {
+          "platform": "x",
+          "url": "https://x.com/endy_yokosuka"
+        }
       ]
     },
     {
@@ -126,7 +167,10 @@
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/xjapanlastgig" }
+        {
+          "platform": "x",
+          "url": "https://x.com/xjapanlastgig"
+        }
       ]
     },
     {
@@ -139,10 +183,18 @@
           "platform": "kick",
           "username": "naka7980naka",
           "url": "https://kick.com/naka7980naka"
+        },
+        {
+          "platform": "fuwacchi",
+          "username": "w:global7980",
+          "url": "https://whowatch.tv/profile/w:global7980"
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/7980ken" }
+        {
+          "platform": "x",
+          "url": "https://x.com/7980ken"
+        }
       ]
     },
     {
@@ -155,10 +207,18 @@
           "platform": "kick",
           "username": "migichichi",
           "url": "https://kick.com/migichichi"
+        },
+        {
+          "platform": "fuwacchi",
+          "username": "w:migi_ch",
+          "url": "https://whowatch.tv/profile/w:migi_ch"
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/migi_fuwa" }
+        {
+          "platform": "x",
+          "url": "https://x.com/migi_fuwa"
+        }
       ]
     },
     {
@@ -174,7 +234,10 @@
         }
       ],
       "socials": [
-        { "platform": "x", "url": "https://x.com/PompikaSatoshi" }
+        {
+          "platform": "x",
+          "url": "https://x.com/PompikaSatoshi"
+        }
       ]
     }
   ]
