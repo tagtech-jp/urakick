@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Noto_Sans_JP, JetBrains_Mono, RocknRoll_One } from "next/font/google";
 import "./globals.css";
 import { pageSocialMetadata } from "@/lib/site-metadata";
@@ -48,7 +49,38 @@ export default function RootLayout({
       lang="ja"
       className={`${notoSansJp.variable} ${jetBrainsMono.variable} ${rocknrollOne.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+            <body className="min-h-full flex flex-col">
+        {/* Google Analytics 4 (G-731WEX3KV4) with Consent Mode v2.
+            Order matters: consent defaults must be queued before config. */}
+        <Script id="ga-consent-default" strategy="beforeInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('consent', 'default', {
+              'ad_storage': 'denied',
+              'ad_user_data': 'denied',
+              'ad_personalization': 'denied',
+              'analytics_storage': 'denied',
+              'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+            });
+            gtag('consent', 'default', {
+              'ad_storage': 'denied',
+              'ad_user_data': 'denied',
+              'ad_personalization': 'denied',
+              'analytics_storage': 'granted'
+            });
+          `}
+        </Script>
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-731WEX3KV4"
+          strategy="afterInteractive"
+        />
+        <Script id="ga-config" strategy="afterInteractive">
+          {`
+            gtag('js', new Date());
+            gtag('config', 'G-731WEX3KV4');
+          `}
+        </Script>
         <SiteHeader />
         <main className="flex-1 flex flex-col">{children}</main>
         <SiteFooter />
