@@ -34,10 +34,30 @@ export function SiteFooter() {
             <Link href="/privacy" className="hover:text-[var(--accent-kick)]">
               <JpText text="プライバシーポリシー" />
             </Link>
+            <Link href="/terms" className="hover:text-[var(--accent-kick)]">
+              <JpText text="利用規約" />
+            </Link>
           </nav>
         </div>
         <p className="text-xs text-muted-foreground/70">
           © {new Date().getFullYear()} The Back Kick Gang / <JpText text="裏キック団" />
+        </p>
+        <p className="text-xs leading-relaxed text-muted-foreground/70">
+          © tagtech. All rights reserved.{" "}
+          <JpText text="本サイトのコンテンツ（文章・画像・音声・動画・データ・プログラム等）の無断転載・複製・スクレイピング・クローリング・テキスト/データマイニング・AI/機械学習（生成AIの学習・追加学習・RAG用データベース作成を含む）への利用を禁止します。詳細は" />
+          <Link href="/terms" className="underline underline-offset-2 hover:text-[var(--accent-kick)]">
+            <JpText text="利用規約" />
+          </Link>
+          <JpText text="をご覧ください。" />
+        </p>
+        <p className="text-xs leading-relaxed text-muted-foreground/70">
+          No scraping, crawling, text/data mining, or use for AI/machine-learning
+          training (including generative AI training, fine-tuning, and RAG
+          databases) without prior written permission. See{" "}
+          <Link href="/terms" className="underline underline-offset-2 hover:text-[var(--accent-kick)]">
+            Terms of Use
+          </Link>
+          .
         </p>
       </div>
     </footer>
