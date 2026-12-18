@@ -30,6 +30,7 @@ export const metadata: Metadata = {
   description:
     "ふわっちを主に活動しているメンバーが Kick を盛り上げるために、全一団長が設立した配信者集団。",
   metadataBase: new URL("https://urakick.tagtech.jp"),
+  other: { "tdm-reservation": "1" },
   // Self-canonical per route, resolved against metadataBase (urakick.tagtech.jp).
   alternates: { canonical: "./" },
   ...pageSocialMetadata(
