@@ -31,6 +31,9 @@ export function SiteFooter() {
             <Link href="/contact" className="hover:text-[var(--accent-kick)]">
               <JpText text="お問い合わせ" />
             </Link>
+            <Link href="/privacy" className="hover:text-[var(--accent-kick)]">
+              <JpText text="プライバシーポリシー" />
+            </Link>
           </nav>
         </div>
         <p className="text-xs text-muted-foreground/70">
